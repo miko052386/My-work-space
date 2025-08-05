@@ -1,0 +1,36 @@
+{
+    "tab": {
+        "profile": "div[class='ght-tabs-pane'][aria-label='/setting']",
+        "twoFA": "div[class='ght-tabs-pane'][aria-label='/setting/auth']"
+    },
+    "profile": {
+        "title": "div[class='flex items-center mb-1']",
+        "avatar": {
+            "title": "b[title='Avatar']",
+            "img": "div[class^='ght-form-item-header']:contains('Avatar')~div[class='ght-form-item-body'] img[alt='Setting User Logo']",
+            "btn": "div[class^='ght-form-item-header']:contains('Avatar')~div[class='ght-form-item-body'] button",
+            "input": "div[class^='ght-form-item-header']:contains('Avatar')~div[class='ght-form-item-body'] input"
+        },
+        "name": {
+            "title": "b[title='Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "email": {
+            "title": "b[title='Email']",
+            "input": "div[class^='ght-form-item-header']:contains('Email')~div[class='ght-form-item-body'] input"
+        },
+        "password": {
+            "title": "b[title='Password']",
+            "btn": "div[class^='ght-form-item-header']:contains('Password')~div[class='ght-form-item-body'] button"
+        },
+        "saveBtn": "div[class='content-body'] div[class^='flex'] button",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']",
+        "errorNoti": "div[class^='ght-prompt'][role='alert']"
+    },
+    "twoFA": {
+        "btn": "div[class='content-body'] button[data-variant='contained']"
+    }
+}

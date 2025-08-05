@@ -1,0 +1,12 @@
+{
+    "deleteAnnouncementMsg": {
+        "title": ":nth-child(2) > .ght-notification > .ght-notification-note > .ght-notification-note-message",
+        "content": ":nth-child(2) > .ght-notification > .ght-notification-note > .ght-notification-note-description"
+    } ,
+    "titleColumn":{
+        "errorMsg": "form > div:nth(0) > div:nth(2) > span:nth(0)"
+    },
+    "descriptionColumn":{
+        "errorMsg": "form > div:nth(1) > div:nth(2) > span:nth(0)"
+    }
+}

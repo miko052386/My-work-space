@@ -1,0 +1,9 @@
+{
+    "emailInput": "input[type='email']",
+    "emailError": "div[class^='ght-form-item-header']:contains('Email')~div[class='ght-form-item-explain']>span",
+    "passwordInput": "input[type='password'] ",
+    "pwdError": "div[class^='ght-form-item-header']:contains('Password')~div[class='ght-form-item-explain']>span",
+    "loginBtn": "button[type='submit']",
+    "errorMsg": "div[class^='ght-prompt'][role='alert']",
+    "anotherAccountBtn": "[type='button']:contains('Login Another Account')"
+}

@@ -1,0 +1,184 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editBtn": "nav[role='group'] > strong:contains('Edit')",
+    "reviewBtn": "span[aria-label='resubmit']",
+    "deleteBtn": "div[class='ght-table-label'] button[title='Delete']",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "dropDownMenu": "div[class^='ant-popover css']",
+    "type": {
+        "image": "div[class^='ant-popover css'] label:contains('Image')",
+        "video": "div[class^='ant-popover css'] label:contains('Video')",
+        "html5": "div[class^='ant-popover css'] label:contains('HTML5')",
+        "native": "div[class^='ant-popover css'] label:contains('Native')"
+    },
+    "logs": "tbody > tr > td:nth(1) > div > div > nav[role='group'] > strong:contains('Logs')",
+    "logWindow": {
+        "content": "table > tbody[class='ant-table-tbody'] > tr:nth(1) > td",
+        "addBtn": "table > tbody[class='ant-table-tbody'] > tr:nth(1) > td:nth(0) > button",
+        "nameColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(0) > td > div > p",
+        "landingUrlColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(1) > td > div > p",
+        "thirdPartyTrackingTagColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(2) > td > div > p"
+    },
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(2)",
+        "statusColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(3)",
+        "typeColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(4)",
+        "sizeColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(5)",
+        "landingUrlColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(6)",
+        "campsAdgpsColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(7)",
+        "imprColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(8)",
+        "clickColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(9)",
+        "ctrColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(10)",
+        "cpcColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(11)",
+        "cpmColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(12)",
+        "totalSpendingColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(13)",
+        "spendingTodayColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(14)",
+        "uploadedTimeColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(15)",
+        "checkboxTd": "label[class~='ght-checkbox'] input",
+        "thumbnailTd": "td[class~='ght-table-fixed'] div[class^='style_single_image_container']",
+        "nameTd": "td[class~='ght-table-fixed'] div[role='textbox']",
+        "statusTd": "td[class~='ght-table-fixed'] span[class='ght-icon ght-item-space ']~span",
+        "typeTd": "td[class~='ght-table-fixed']:nth-child(4)",
+        "sizeTd": "td[class='ght-table-cell']:nth-child(5)",
+        "landingUrlTd": "td[class='ght-table-cell']:nth-child(6)",
+        "campsAdgpsTd": "td[class='ght-table-cell']:nth-child(7)",
+        "imprTd": "td[class='ght-table-cell']:nth-child(8)",
+        "clickTd": "td[class='ght-table-cell']:nth-child(9)",
+        "ctrTd": "td[class='ght-table-cell']:nth-child(10)",
+        "cpcTd": "td[class='ght-table-cell']:nth-child(11)",
+        "cpmTd": "td[class='ght-table-cell']:nth-child(12)",
+        "totalSpendingTd": "td[class='ght-table-cell']:nth-child(13)",
+        "spendingTodayTd": "td[class='ght-table-cell']:nth-child(14)",
+        "uploadedTimeTd": "td[class='ght-table-cell']:nth-child(15)",
+        "preview": "div[class='ant-modal-mask']",
+        "statusLog": "div[role='dialog']>div>div[class='ant-modal-content']"
+
+    },
+    "campsAdgps": {
+        "panel": "div[class^='ant-popover css']",
+        "campColumn": "div[style='overflow: auto;']:eq(0)",
+        "adgpColumn": "div[style='overflow: auto;']:eq(1)"
+    },
+    "creativePage": {
+        "path": "div[aria-label='Breadcrumb']>div",
+        "pageTitle": "div[class^='style_form_header']",
+        "name": {
+            "title": "b[title='Creative Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Creative Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Creative Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Creative Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "landingPageUrl": {
+            "title": "b[title='Landing Page URL']",
+            "textarea": "div[class^='ght-form-item-header']:contains('Landing Page URL')~div[class='ght-form-item-body'] textarea",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Landing Page URL']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Landing Page URL')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "thirdPartyTrackingTag": {
+            "title": "b[title='3-Party Tracking Tag']",
+            "btn": "div[class^='ght-form-item-header']:contains('3-Party Tracking Tag')~div[class='ght-form-item-body'] button",
+            "textarea": "div[class^='ght-form-item-header']:contains('3-Party Tracking Tag')~div[class='ght-form-item-body'] textarea",
+            "delete": "div[class^='ght-form-item-header']:contains('3-Party Tracking Tag')~div[class='ght-form-item-body'] span[aria-label='delete']"
+        },
+        "adSizeTable": {
+            "abbr": "div[class^='ght-form-item-header']:contains('Upload Creative') abbr",
+            "open": "div[class^='style_ad_guide_container']"
+        },
+        "upload": {
+            "title": "b[title='Upload Creative']",
+            "browse": "div[class^='ght-form-item-header']:contains('Upload Creative')~div[class='ght-form-item-body'] label",
+            "input": "div[class^='ght-form-item-header']:contains('Upload Creative')~div[class='ght-form-item-body'] input",
+            "info": "div[class^='ght-form-item-header']:contains('Upload Creative')~div[class='ght-form-item-body'] div[class='description']",
+            "uploadList": "div[class^='style_upload_note_container']",
+            "cancel": "span[aria-label='close']",
+            "errorStatus": "div[class^='ght-form-item-header']:contains('Upload Creative')~div[class='ght-form-item-body'] div[aria-invalid='true']",
+            "errorMsg": "div[class^='style_upload_note_container'] div[data-status='error']>span"
+        },
+        "preview": {
+            "title": "b[title='Preview']",
+            "section": "div[class^='ght-form-item-header']:contains('Preview')~div[class='ght-form-item-body'] div[class^='style_ad_form_preview_container']"
+        },
+        "native": {
+            "image": {
+                "title": "b[title='Upload Main Images']",
+                "browse": "div[class^='ght-form-item-header']:contains('Upload Main Images')~div[class='ght-form-item-body'] label",
+                "input": "div[class^='ght-form-item-header']:contains('Upload Main Images')~div[class='ght-form-item-body'] input",
+                "info": "div[class^='ght-form-item-header']:contains('Upload Main Images')~div[class='ght-form-item-body'] div[class='description']",
+                "uploadList": "div[class^='style_upload_note_container']",
+                "errorStatus": "div[class^='ght-form-item-header']:contains('Upload Main Images')~div[class='ght-form-item-body'] div[aria-invalid='true']",
+                "errorMsg": "div[class^='style_upload_note_container'] div[data-status='error']>span"
+            },
+            "logo": {
+                "title": "b[title='Upload Logo']",
+                "uploadBtn": "div[class^='ght-form-item-header']:contains('Upload Logo')~div[class='ght-form-item-body'] button",
+                "input": "div[class^='ght-form-item-header']:contains('Upload Logo')~div[class='ght-form-item-body'] input",
+                "info": "div[class^='ght-form-item-header']:contains('Upload Logo')~div[class='ght-form-item-body'] div[class='description']",
+                "errorStatus": "div[class^='ght-form-item-header']:contains('Upload Logo')~div[class='ght-form-item-body'] div[aria-invalid='true']",
+                "errorText": "div[class^='ght-form-item-header']:contains('Upload Logo')~div[class='ght-form-item-body'] div[class*='text-error']"
+            },
+            "headlines": {
+                "title": "b[title='Headlines']",
+                "input": "div[class^='ght-form-item-header']:contains('Headlines')~div[class='ght-form-item-body'] input",
+                "textLimit": "div[class^='ght-form-item-header']:contains('Headlines')~div[class='ght-form-item-explain'] span[class='ght-form-item-character']",
+                "errorStatus": "div[class$='ght-form-item-error'] b[title='Headlines']",
+                "errorMsg": "div[class^='ght-form-item-header']:contains('Headlines')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+            },
+            "advertiser": {
+                "title": "b[title='Advertiser']",
+                "input": "div[class^='ght-form-item-header']:contains('Advertiser')~div[class='ght-form-item-body'] input",
+                "textLimit": "div[class^='ght-form-item-header']:contains('Advertiser')~div[class='ght-form-item-explain'] span[class='ght-form-item-character']",
+                "errorStatus": "div[class$='ght-form-item-error'] b[title='Advertiser']",
+                "errorMsg": "div[class^='ght-form-item-header']:contains('Advertiser')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+            },
+            "body": {
+                "title": "b[title='Body Content Descriptions']",
+                "textarea": "div[class^='ght-form-item-header']:contains('Body Content Descriptions')~div[class='ght-form-item-body'] textarea",
+                "textLimit": "div[class^='ght-form-item-header']:contains('Body Content Descriptions')~div[class='ght-form-item-explain'] span[class='ght-form-item-character']",
+                "errorStatus": "div[class$='ght-form-item-error'] b[title='Body Content Descriptions']",
+                "errorMsg": "div[class^='ght-form-item-header']:contains('Body Content Descriptions')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+            },
+            "callToAction": {
+                "title": "b[title='Call to action Content']",
+                "input": "div[class^='ght-form-item-header']:contains('Call to action Content')~div[class='ght-form-item-body'] input",
+                "textLimit": "div[class^='ght-form-item-header']:contains('Call to action Content')~div[class='ght-form-item-explain'] span[class='ght-form-item-character']",
+                "errorStatus": "div[class$='ght-form-item-error'] b[title='Call to action Content']",
+                "errorMsg": "div[class^='ght-form-item-header']:contains('Call to action Content')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+            },
+            "preview": {
+                "title": "b[title='Style Native Creative Preview']",
+                "editTitle": "b[title='Preview']",
+                "img": "div[class^='ght-form-item-header']:contains('Style Native Creative Preview')~div[class='ght-form-item-body'] div[class^='relative']>span>img",
+                "rightRow": "div[class^='ght-form-item-header']:contains('Style Native Creative Preview')~div[class='ght-form-item-body'] button[aria-label='right']",
+                "head": "div[class^='style_native_preview_description_container']>b",
+                "body": "div[class^='style_native_preview_description_container']>p",
+                "advertiser": "div[class^='style_native_preview_description_row']>b",
+                "logo": "div[class^='style_native_preview_description_row']>span>span>img",
+                "actionBtn": "div[class^='style_native_preview_description_row'] button"
+            }
+        },
+        "submitBtn": "div[class^=style_form_footer_container] button[title='Submit']",
+        "cancelBtn": "div[class^=style_form_footer_container] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    },
+    "filter": {
+        "menu": "div[class^='ant-popover css']",
+        "statusBtn": "div[class='ght-table-label'] div[class$='gap-2']>div:nth-child(1) span[class='ght-input-wrapper w-full']",
+        "disapprovedBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Conditionally Approved']",
+        "approvedBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Approved']",
+        "pendingBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Pending']",
+        "typeBtn": "div[class='ght-table-label'] div[class$='gap-2']>div:nth-child(2) span[class='ght-input-wrapper w-full']",
+        "imageBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Image']",
+        "htmlBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='HTML5']",
+        "videoBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Video']",
+        "nativeBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Native']"
+    }
+}

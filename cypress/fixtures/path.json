@@ -1,0 +1,18 @@
+{
+    "GH": "https://www.ghtinc.com",
+    "MI": "https://mi.ghtinc.com/language/en/insights-internal-2",
+    "MI_violet": "https://mi.ghtinc.com/language/en/insights-internal-violet",
+    "login": "/user/login",
+    "campaign": "/campaign",
+    "creative": "/creatives",
+    "adGroup": "/adgroup",
+    "targeting": "/targeting",
+    "audience": "/audience",
+    "analytics": "/event",
+    "setting": "/setting",
+    "twoFA": "/setting/auth",
+    "account": "/account",
+    "changePwd": "/user/password",
+    "brand": "/brand",
+    "creativeManagement": "/creatives/review"
+}

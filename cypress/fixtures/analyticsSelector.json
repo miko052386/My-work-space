@@ -1,0 +1,131 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "viewBtn": "nav[role='group']>a",
+    "editBtn": "nav[role='group']>strong",
+    "deleteBtn": "button[title='Delete']",
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(1)",
+        "actionColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(2)",
+        "nameTd": "td[class='ght-table-cell'] div[role='textbox']"
+    },
+    "proSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']"
+    },
+    "detail": {
+        "path": "div[aria-label='Breadcrumb']>div",
+        "allMonitoringTab": "div[class='ght-tabs-pane'][aria-label='/event/[id]']",
+        "customMonitoringTab": "div[class='ght-tabs-pane'][aria-label='/event/[id]/monitoring']",
+        "trackingCodeTab": "div[class='ght-tabs-pane'][aria-label='/event/[id]/tracking']"
+    },
+    "allEventsMonitoring": {
+        "eventMenu": "div[class^='ght-table-container']",
+        "menuLoading": "span[data-loading='true']",
+        "datePicker": "div[class~='ant-picker-range']",
+        "datePanel": "div[class='ant-picker-panel-layout']",
+        "chart": "div[class='recharts-wrapper']",
+        "eventLabel": "div[class='recharts-legend-wrapper']",
+        "eventsTooltip": "div[class='recharts-default-tooltip']"
+    },
+    "customMonitoring": {
+        "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+        "editHref": "nav[role='group']>a",
+        "deleteBtn": "nav[role='group']>strong",
+        "pageList": {
+            "loading": "div[class$='ght-table-loading']",
+            "table": "div[class='ght-table-body']",
+            "nameColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(1)",
+            "typesColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(2)",
+            "numberColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(3)",
+            "nameTd": "td[class='ght-table-cell'] div[role='textbox']",
+            "typesTd": "td[class='ght-table-cell']:nth-child(2)",
+            "numberTd": "td[class='ght-table-cell']:nth-child(3)"
+        },
+        "set": {
+            "drawer": "div[class~='ant-drawer-open']",
+            "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+            "name": {
+                "title": "b[title='Monitoring Name']",
+                "input": "div[class^='ght-form-item-header']:contains('Monitoring Name')~div[class='ght-form-item-body'] input",
+                "errorStatus": "div[class$='ght-form-item-error'] b[title='Monitoring Name']",
+                "errorMsg": "div[class^='ght-form-item-header']:contains('Monitoring Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+            },
+            "event": {
+                "title": "b[title='Source Event']",
+                "selector": "div[class^='ght-form-item-header']:contains('Source Event')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+                "menu": "div[class^='ant-popover css']"
+            },
+            "campaign": {
+                "title": "b[title='Filter Campaign']",
+                "btn": "div[class^='ght-form-item-header']:contains('Filter Campaign')~div[class='ght-form-item-body'] button",
+                "listbox": {
+                    "panel": "div[class^='ant-popover css'] div[aria-label='listboxs']",
+                    "header": "div[class^='ant-popover css'] div[class*='style_listboxs_header']",
+                    "campList": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix']",
+                    "label": "div[class^='ant-popover css'] label[class='ght-checkbox']",
+                    "selected": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2']",
+                    "chip": "div[class^='ant-popover css'] div[role='listitem']",
+                    "chipClose": "div[class^='ant-popover css'] span[aria-label='close']",
+                    "submitBtn": "div[class^='ant-popover css'] div[role='toolbar'] button[title='Submit']"
+                },
+                "preview": {
+                    "section": "div[aria-label='listboxs_board']",
+                    "title": "div[aria-label='listboxs_board'] b[role='textbox']",
+                    "chip": "div[aria-label='listboxs_board'] div[role='listitem']",
+                    "close": "div[aria-label='listboxs_board'] span[aria-label='close']",
+                    "editBtn": "div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+                    "deleteBtn": "div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+                }
+            },
+            "url": {
+                "title": "b[title='Filter URL']",
+                "btn": "div[class^='ght-form-item-header']:contains('Filter URL')~div[class='ght-form-item-body'] button",
+                "textarea": "div[class^='ght-form-item-header']:contains('Filter URL')~div[class='ght-form-item-body'] textarea",
+                "deleteBtn": "div[class^='ght-form-item-header']:contains('Filter URL')~div[class='ght-form-item-body'] span[aria-label='delete']"
+            },
+            "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+            "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+            "successMsg": "div[class*='ght-notification-success']",
+            "errorMsg": "div[class~='ght-message-error']"
+        }
+    },
+    "trackingCode": {
+        "overview": {
+            "title": "b[title='Overview']",
+            "content": "div[class^='ght-form-item-header']:contains('Overview')~div[class='ght-form-item-body']"
+        },
+        "baseCode": {
+            "title": "b[title='Base Code']",
+            "icon": "div[class^='ght-form-item-header']:contains('Base Code') span[aria-label='info-circle']",
+            "tooltip": "div[class='ant-tooltip-content']",
+            "board": "div[class^='ght-form-item-header']:contains('Base Code')~div[class='ght-form-item-body']",
+            "copyBtn": "div[class^='ght-form-item-header']:contains('Base Code')~div[class='ght-form-item-body'] button"
+        },
+        "eventCode": {
+            "title": "b[title='Standard Event Code']",
+            "icon": "div[class^='ght-form-item-header']:contains('Standard Event Code') span[aria-label='info-circle']",
+            "tooltip": "div[class='ant-tooltip-content']",
+            "board": "div[class^='ght-form-item-header']:contains('Standard Event Code')~div[class='ght-form-item-body']",
+            "copyBtn": "div[class^='ght-form-item-header']:contains('Standard Event Code')~div[class='ght-form-item-body'] button"
+        },
+        "successMsg": "div[class*='ght-notification-success']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    }
+}

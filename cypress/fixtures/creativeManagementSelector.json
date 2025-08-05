@@ -1,0 +1,26 @@
+{
+    "search":"[placeholder='Search']",
+    "submitBtn": "div[class='w-fit mr-auto grid grid-flow-col gap-2']>div>button",
+    "rejectBtn": "div[class='w-fit mr-auto grid grid-flow-col gap-2']>button",
+    "pageList": {
+        "creativeName": "tr>th",
+        "status": "tr>th",
+        "type": "tr>th",
+        "size": "tr>th",
+        "landingPageUrl": "tr>th",
+        "uploadedTime": "tr>th",
+        "filter": {
+            "input": "[placeholder='All Type']",
+            "image": "div[class='ght-list-items']>label",
+            "video": "div[class='ght-list-items']>label",
+            "html5": "div[class='ght-list-items']>label",
+            "native": "div[class='ght-list-items']>label"
+        }
+    },
+    "creativeList": {
+        "name": "tbody>tr>td"
+    },
+    "popupWindow": {
+        "submitBtn": "div[class='ant-modal-body']>[class^='style_dialog_body_container']>[class^='style_form_footer_container']>button"
+    }
+}

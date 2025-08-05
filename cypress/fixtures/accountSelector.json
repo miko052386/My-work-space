@@ -1,0 +1,89 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editBtn": "button[title='Edit']",
+    "deleteBtn": "button[title='Delete']",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']",
+        "emailColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(2)",
+        "roleColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(3)",
+        "brandColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(4)",
+        "adColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(5)",
+        "authColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(6)",
+        "lastLoginColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(7)",
+        "joinColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(8)",
+        "actionColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(9)",
+        "nameTd": "td[class~='ght-table-fixed'] div[class='truncate']",
+        "emailTd": "td[class='ght-table-cell']:nth-child(2)",
+        "roleTd": "td[class='ght-table-cell']:nth-child(3)",
+        "brandTd": "td[class='ght-table-cell']:nth-child(4)",
+        "adTd": "td[class='ght-table-cell']:nth-child(5)",
+        "authTd": "td[class='ght-table-cell']:nth-child(6)",
+        "lastLoginTd": "td[class='ght-table-cell']:nth-child(7)",
+        "joinTd": "td[class='ght-table-cell']:nth-child(8)",
+        "actionTd": "td[class='ght-table-cell']:nth-child(9)"
+    },
+    "accountSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "email": {
+            "title": "b[title='Email']",
+            "input": "div[class^='ght-form-item-header']:contains('Email')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Email']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Email')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "role": {
+            "title": "b[title='Role']",
+            "selector": "div[class^='ght-form-item-header']:contains('Role')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']",
+            "sa": "label[title='SuperAdmin']",
+            "admin": "label[title='Admin']",
+            "user": "label[title='User']"
+        },
+        "brand": {
+            "title": "b[title='Brand']",
+            "selector": "div[class^='ght-form-item-header']:contains('Brand')~div[class='ght-form-item-body'] div[class='ant-select-selector']",
+            "menu": "div[class^='ant-select-dropdown css']",
+            "options": "div[class~='ant-select-item-option']",
+            "errorStatus": "div[class^='ght-form-item-header']:contains('Brand')~div[class='ght-form-item-body'] label[aria-invalid='true']"
+        },
+        "advertiser": {
+            "title": "b[title='Advertiser']",
+            "selector": "div[class^='ght-form-item-header']:contains('Advertiser')~div[class='ght-form-item-body'] div[class='ant-select-selector']",
+            "menu": "div[class^='ant-select-dropdown css']",
+            "options": "div[class~='ant-select-item-option']",
+            "errorStatus": "div[class^='ght-form-item-header']:contains('Advertiser')~div[class='ght-form-item-body'] label[aria-invalid='true']"
+        },
+        "markup": {
+            "title": "b[title='Markup']",
+            "checkbox": "div[class^='ght-form-item-header']:contains('Markup')~div[class^='ght-form-item-body']"
+        },
+        "platform": {
+            "title": "b[title='Platform']",
+            "checkbox": "div[class^='ght-form-item-header']:contains('Platform')~div[class^='ght-form-item-body']"
+        },
+        "rule": {
+            "title": "div[class$='ght-prompt-bordered'] div[class='ght-prompt-message']",
+            "content": "div[class$='ght-prompt-bordered'] div[class='ght-prompt-description']"
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']",
+        "errorNoti": "div[class$='ght-notification-error']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    }
+}

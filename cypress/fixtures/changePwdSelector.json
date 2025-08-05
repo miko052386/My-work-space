@@ -1,0 +1,13 @@
+{
+    "newPassword": {
+        "title": "b[title='New Password']",
+        "input": "div[class^='ght-form-item-header']:contains('New Password')~div[class='ght-form-item-body'] input"
+    },
+    "confirm": {
+        "title": "b[title='Confirm Password']",
+        "input": "div[class^='ght-form-item-header']:contains('Confirm Password')~div[class='ght-form-item-body'] input"
+    },
+    "rule": "div[class^='style_login_form_description']",
+    "error": "div[class^='ght-prompt'][role='alert']",
+    "submit": "button[data-variant='contained']"
+}

@@ -1,0 +1,91 @@
+{
+    "page": {
+        "btn": "button[class*=menu]",
+        "panel": "div[class^='style_header_menu_container']",
+        "href": {
+            "camp": "a[role='menuitem'][href='/campaign']",
+            "adgp": "a[role='menuitem'][href='/adgroup']",
+            "report": "a[role='menuitem'][href='/report']",
+            "creative": "a[role='menuitem'][href='/creatives']",
+            "targeting": "a[role='menuitem'][href='/targeting']",
+            "audience": "a[role='menuitem'][href='/audience']",
+            "analytics": "a[role='menuitem'][href='/event']",
+            "setting": "a[role='menuitem'][href='/setting']",
+            "brand": "a[role='menuitem'][href='/brand']",
+            "account": "a[role='menuitem'][href='/account']",
+            "creativeManagement": "a[role='menuitem'][href='/creatives/review']",
+            "currencyManagement": "a[role='menuitem'][href='/currency']"
+        }
+    },
+    "selectAd": {
+        "btn": "main>header button[class*='style_header_advertiser']",
+        "searchBar": "div[class~='ght-dropdown-open'] div[type='search']+label>input",
+        "brand": "div[role='menu']",
+        "advertiser": "div[class^='style_header_advertisers_list']",
+        "submit": "div[class^='ant-popover css'] button[title='Submit']"
+    },
+    "account": {
+        "btn": "main>header>div[class^='style_header_user']",
+        "img": "main>header>div[class^='style_header_user'] img[alt='User-Logo']",
+        "role": "main>header>div[class^='style_header_user'] h6",
+        "name": "main>header>div[class^='style_header_user'] h5",
+        "setting": "a[href='/setting']",
+        "logout": {
+            "btn": "a[role='button']",
+            "window": {
+                "submit": "div[class='ant-modal-body'] button[title='Submit']"
+            }
+        }
+    },
+    "announcement": {
+        "announcementList": "[class^='style_announcement_dialog_container']",
+        "addAnnouncementBtn": "[class^='style_announcement_dialog_toolbar_container'] > span[aria-label='short-chat-add']",
+        "window": "[class*='ant-popover-placement-bottomRight'] > [class='ant-popover-content'] > [class='ant-popover-inner']",
+        "title": {
+            "column": "form > div > div:nth(1) > span > input",
+            "text": "[class^='style_announcement_list_container'] > div:nth(0) > div > b"
+        },
+        "description": {
+            "column": "form > div:nth(1) > div:nth(1) > span > textarea",
+            "text": "[class^='style_announcement_list_container'] > div:nth(0) > div > p"
+        },
+        "deleteWindow": {
+            "deleteBtn": "[class^='style_inset_confirm_toolbar'] > button:nth(1)",
+            "noBtn": "[class^='style_inset_confirm_toolbar'] > button:nth(0)"
+        },
+        "submitBtn": "[class^='style_form_footer_container'] > button[title='Submit']",
+        "cancelBtn": "[class^='style_form_footer_container'] > button[title='Cancel']",
+        "dialogContent": "[class^='style_inset_confirm_mask'] > div > p",
+        "container": "[role='listitem']",
+        "time": "[class^='style_announcement_item_context'] > time",
+        "icon": "button[class*='announcement_button']",
+        "menuBtn": "[class^='style_announcement_list_container'] > div:nth(0) > span > span",
+        "menuDeleteBtn": "[class^='style_announcement_item_option_container'] > [role='menuitem']:contains('Delete')"
+    },
+    "activity": {
+        "activityBtn": "[title='Activities']",
+        "dialog": "[class='ant-popover-inner-content'][role='dialog']",
+        "contentList": "[class^='style_activity_list_container'] > div > div",
+        "content": "[class^='style_notification_diaactivity_container']",
+        "toolbar": "[class^='style_notification_diaactivity_toolbar']",
+        "noDataImg": "[class^='style_notification_diaactivity_container']>[class$='ant-empty-normal']",
+        "moreBtn": "[class^='style_activity_list_container'] > div > span[aria-label='more']",
+        "moreBtnOption": {
+            "openDetail": "[class^='ant-popover css']>div>div>div>div>div>label",
+            "goTo": "[class^='ant-popover css']>div>div>div>div>div>label"
+        },
+        "description": {
+            "name": "tbody>tr"
+        },
+        "filterBtn": "[aria-label='filter']",
+        "filterDetail": {
+            "run": "div[class^='style_activity_filter_title']:contains('Activity by')~div[role='menu']>div",
+            "add": "div[class^='style_activity_filter_title']:contains('Activity by')~div[role='menu']>div",
+            "update": "div[class^='style_activity_filter_title']:contains('Activity by')~div[role='menu']>div",
+            "campaign": "div[class^='style_activity_filter_title']:contains('Model by')~div[role='menu']>div",
+            "adgroup": "div[class^='style_activity_filter_title']:contains('Model by')~div[role='menu']>div",
+            "ad": "div[class^='style_activity_filter_title']:contains('Model by')~div[role='menu']>div",
+            "searchInput": "span[class='ght-input-wrapper w-full']>input[placeholder='Search by ID']"
+        }
+    }
+}

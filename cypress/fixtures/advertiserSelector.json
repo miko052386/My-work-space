@@ -1,0 +1,40 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editBtn": "button[title='Edit']",
+    "deleteBtn": "button[title='Delete advertiser']",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "brandPath": "div[aria-label='Breadcrumb']>div",
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(1)",
+        "userColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(2)",
+        "actionColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(3)",
+        "nameTd": "td[class='ght-table-cell']:nth-child(1)",
+        "userTd": "td[class='ght-table-cell']:nth-child(2)",
+        "userTooltip": "div[class*='ant-tooltip css']",
+        "actionTd": "td[class='ght-table-cell']:nth-child(3)"
+    },
+    "adSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Advertiser Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Advertiser Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Advertiser Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Advertiser Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']",
+            "textLimit": "div[class^='ght-form-item-header']:contains('Advertiser Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-character']"
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']",
+        "errorNoti": "div[class*='ght-notification-error']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "root": {
+    "email": "root@ghtinc.com",
+    "password": "Ghtinc.com2023",
+    "name": "Root"
+  },
+  "autotest": {
+    "email": "autotest123@ghtinc.com",
+    "password": "Autotest123",
+    "name": "AutoTest"
+  },
+  "autotestMa": {
+    "email": "autotestma@ghtinc.com",
+    "password": "Autotest123",
+    "name": "AutoTest_Manager"
+  },
+  "autotestSA": {
+    "email": "autotestsa@ghtinc.com",
+    "password": "Autotest123",
+    "name": "AutoTest_SA"
+  },
+  "autotestAdmin": {
+    "email": "autotestadmin@ghtinc.com",
+    "password": "Autotest123",
+    "name": "AutoTest_Admin"
+  },
+  "autotestUser": {
+    "email": "autotestuser@ghtinc.com",
+    "password": "Autotest123",
+    "name": "AutoTest_User"
+  }
+}

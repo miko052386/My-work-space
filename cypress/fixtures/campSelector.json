@@ -1,0 +1,152 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editHref": "nav[role='group']>a:contains('Edit')",
+    "editBtn": "button[type='button']:contains('Edit')",
+    "adgpHref": "nav[role='group']>a:contains('Adgps')",
+    "copyBtn": "nav[role='group']>strong:contains('Copy')",
+    "deleteBtn": "div[class='ght-table-label'] button[title='Delete']",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "logs": "tbody > tr > td:nth(1) > div > div > nav[role='group'] > strong:contains('Logs')",
+    "logWindow": {
+        "content": "table > tbody[class='ant-table-tbody'] > tr:nth(1) > td",
+        "addBtn": "table > tbody[class='ant-table-tbody'] > tr:nth(1) > td:nth(0) > button",
+        "nameColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(0) > td > div > p",
+        "budgetColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(1) > td > div > p",
+        "imprCapColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(2) > td > div > p",
+        "telcoMarupColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(3) > td > div > p",
+        "agencyMarupColumn": "table[class='ght-descriptions-table'] > tbody > tr:nth(4) > td > div > p"
+    },
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(2)",
+        "statusColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(3)",
+        "actionColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(4)",
+        "imprColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(5)",
+        "clickColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(6)",
+        "ctrColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(7)",
+        "cpcColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(8)",
+        "cpmColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(9)",
+        "spendingProgressColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(10)",
+        "spendingTodayColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(11)",
+        "dailyBudgetColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(12)",
+        "totalStatusColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(13)",
+        "totalSpendingColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(14)",
+        "totalBudgetColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(15)",
+        "remainingBudgetColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(16)",
+        "durationColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(17)",
+        "targetingDatesColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(18)",
+        "checkboxTd": "label[class~='ght-checkbox'] input",
+        "nameTd": "td[class~='ght-table-fixed'] div[role='textbox']",
+        "statusTd": "td[class~='ght-table-fixed'] span[role='textbox']",
+        "actionTd": "td[class~='ght-table-fixed']>label[role='switch']",
+        "imprTd": "td[class='ght-table-cell']:nth-child(5)",
+        "clickTd": "td[class='ght-table-cell']:nth-child(6)",
+        "ctrTd": "td[class='ght-table-cell']:nth-child(7)",
+        "cpcTd": "td[class='ght-table-cell']:nth-child(8)",
+        "cpmTd": "td[class='ght-table-cell']:nth-child(9)",
+        "spendingProgresTd": "td[class='ght-table-cell']:nth-child(10)",
+        "spendingTodayTd": "td[class='ght-table-cell']:nth-child(11)",
+        "dailyBudgetTd": "td[class='ght-table-cell']:nth-child(12)",
+        "totalStatusTd": "td[class='ght-table-cell']:nth-child(13)",
+        "totalSpendingTd": "td[class='ght-table-cell']:nth-child(14)",
+        "totalBudgetTd": "td[class='ght-table-cell']:nth-child(15)",
+        "remainingBudgetTd": "td[class='ght-table-cell']:nth-child(16)",
+        "durationTd": "td[class='ght-table-cell']:nth-child(17)",
+        "targetingDatesTd": "td[class='ght-table-cell']:nth-child(18)"
+    },
+    "campSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Campaign Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Campaign Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Campaign Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Campaign Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "copy": {
+            "nameTitle": "b[title='Name']",
+            "nameInput": "div[class^='ght-form-item-header']:contains('Name')~div[class='ght-form-item-body'] input"
+        },
+        "budget": {
+            "title": "b[title='Total Budget']",
+            "input": "div[class^='ght-form-item-header']:contains('Total Budget')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Total Budget']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Total Budget')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "capping": {
+            "title": "b[title='Frequency Capping']",
+            "input": "div[class^='ght-form-item-header']:contains('Frequency Capping')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Frequency Capping']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Frequency Capping')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "project": {
+            "title": "b[title='Conversion Project']",
+            "selector": "div[class^='ght-form-item-header']:contains('Conversion Project')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']",
+            "event": {
+                "field": "div[class='ght-form-item ght-form-item-vertical'] b[title='Conversion Event']",
+                "title": "b[title='Conversion Event']",
+                "selector": "div[class^='ght-form-item-header']:contains('Conversion Event')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+                "menu": "div[class^='ant-popover css']"
+            }
+        },
+        "telcoMarkup": {
+            "title": "b[title='Telco Markup']",
+            "input": "div[class^='ght-form-item-header']:contains('Telco Markup')~div[class='ght-form-item-body'] input"
+        },
+        "markup": {
+            "title": "b[title='Markup']",
+            "input": "div[class^='ght-form-item-header']:contains('Markup')~div[class='ght-form-item-body'] input"
+        },
+        "date": {
+            "title": "b[title='Duration']",
+            "start": "div[class*='ant-picker-input']:nth-child(1)>input",
+            "end": "div[class*='ant-picker-input']:nth-child(3)>input",
+            "panel": "div[class='ant-picker-panels']",
+            "table": "table[class='ant-picker-content']"
+        },
+        "chooseDate": {
+            "title": "b[title='Targeting Dates']",
+            "btn": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] button",
+            "listbox": {
+                "panel": "div[class^='ant-picker-dropdown css'] div[class='ant-picker-date-panel']",
+                "table": "div[class^='ant-picker-dropdown css'] table",
+                "nextMonthBtn": "button[class='ant-picker-header-next-btn']",
+                "day": "td[class^='ant-picker-cell']"
+            },
+            "preview": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board']",
+            "previewTitle": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] b[role='textbox']",
+            "chip": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='listitem']",
+            "close": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] span[aria-label='close']",
+            "editBtn": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+            "delBtn": "div[class^='ght-form-item-header']:contains('Targeting Dates')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']",
+        "errorNoti": "div[class$='ght-notification-error']",
+        "warningMsg": "div[type='warning']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    },
+    "campPath": "div[aria-label='Breadcrumb']>div",
+    "overviewTab": "div[class='ght-tabs-pane'][aria-label='/campaign/[id]']",
+    "adgpTab": "div[class='ght-tabs-pane'][aria-label='/campaign/[id]/adgroup']",
+    "overviewLabel": "table tr[class='ght-descriptions-row']",
+    "filter": {
+        "menu": "div[class^='ant-popover css']",
+        "statusBtn": "div[class='ght-table-label'] span[class='ght-input-wrapper w-full']",
+        "finishedBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Finished']",
+        "readyBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Ready']",
+        "noAdsBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='No Ads']",
+        "noBudgetBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='No Budget']",
+        "timeLimitBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Time Limit Reached']",
+        "eligibleBtn": "div[class^='ant-popover css'] div[class='ght-list-items']>label[title='Eligible']"
+    }
+}

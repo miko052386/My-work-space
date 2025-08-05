@@ -1,0 +1,130 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editHref": "nav[role='group']>a",
+    "deleteBtn": "div[class='ght-table-label'] button[title='Delete']",
+    "exportBtn": "nav[role='group']>strong",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(2)",
+        "statusColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(3)",
+        "typeColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(4)",
+        "userColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(5)",
+        "checkboxTd": "label[class~='ght-checkbox'] input",
+        "nameTd": "td[class~='ght-table-fixed'] div[role='textbox']",
+        "statusTd": "td[class~='ght-table-fixed']:nth-child(3)",
+        "typeTd": "td[class='ght-table-cell']:nth-child(4)",
+        "userTd": "td[class='ght-table-cell']:nth-child(5)"
+    },
+    "audSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Audience Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Audience Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Audience Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Audience Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "type": {
+            "title": "b[title='Type']",
+            "radio": "div[class^='ght-form-item-header']:contains('Type')~div[class='ght-form-item-body'] div[class$='ght-radio-group']"
+        },
+        "upload": {
+            "title": "b[title='Upload File']",
+            "input": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] input",
+            "drag": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] div[class~='ght-upload-drag']",
+            "btn": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] button",
+            "prompt": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] div[class*='ght-prompt-size']",
+            "success": "span[aria-label='check-heavy-bubble-constant']",
+            "fail": "span[aria-label='error-heavy-bubble-constant']",
+            "formatInfo": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] div[class='description']",
+            "downloadBtn": "b[title='Upload File']~a",
+            "errorStatus": "div[class^='ght-form-item-header']:contains('Upload File')~div[class='ght-form-item-body'] div[aria-invalid='true']"
+        },
+        "targetDays": {
+            "title": "b[title='Target Days']",
+            "selector": "div[class^='ght-form-item-header']:contains('Target Days')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']"
+        },
+        "project": {
+            "title": "b[title='Project']",
+            "selector": "div[class^='ght-form-item-header']:contains('Project')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Project']"
+        },
+        "event": {
+            "field": "div[class='ght-form-item ght-form-item-vertical'] b[title='Project Events Condition']",
+            "title": "b[title='Project Events Condition']",
+            "btn": "div[class^='ght-form-item-header']:contains('Project Events Condition')~div[class='ght-form-item-body'] button",
+            "errorStatus": "div[class^='ght-form-item-header']:contains('Project Events Condition')~div[class='ght-form-item-body'] label[aria-invalid='true']",
+            "listbox": {
+                "panel": "div[class^='ant-popover css'] div[aria-label='listboxs']",
+                "header": "div[class^='ant-popover css'] div[class*='style_listboxs_header']",
+                "event": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix']",
+                "label": "div[class^='ant-popover css'] label[class='ght-checkbox']",
+                "selected": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2']",
+                "chip": "div[class^='ant-popover css'] div[role='listitem']",
+                "chipClose": "div[class^='ant-popover css'] span[aria-label='close']",
+                "submitBtn": "div[class^='ant-popover css'] div[role='toolbar'] button[title='Submit']"
+            },
+            "preview": {
+                "section": "div[aria-label='listboxs_board']",
+                "title": "div[aria-label='listboxs_board'] b[role='textbox']",
+                "chip": "div[aria-label='listboxs_board'] div[role='listitem']",
+                "close": "div[aria-label='listboxs_board'] span[aria-label='close']",
+                "editBtn": "div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+                "deleteBtn": "div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+            }
+        },
+        "advertising": {
+            "title": "b[title='Advertising']",
+            "radio": "div[class^='ght-form-item-header']:contains('Advertising')~div[class='ght-form-item-body'] div[class$='ght-radio-group']"
+        },
+        "campaign": {
+            "title": "b[title='Campaign']",
+            "selector": "div[class^='ght-form-item-header']:contains('Campaign')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Campaign']"
+        },
+        "adgp": {
+            "title": "b[title='AdGroup']",
+            "selector": "div[class^='ght-form-item-header']:contains('AdGroup')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='AdGroup']",
+            "noDataIcon": "[class$='ant-empty ant-empty-normal']>[class='ant-empty-image']",
+            "noDataIconDescription": "[class$='ant-empty ant-empty-normal']>[class='ant-empty-image']~[class='ant-empty-description']"
+        },
+        "performance": {
+            "title": "b[title='Performance']",
+            "radio": "div[class^='ght-form-item-header']:contains('Performance')~div[class='ght-form-item-body'] div[class$='ght-radio-group']"
+        },
+        "keyword": {
+            "targetDays": {
+                "title": "form[class='ght-form ght-form-vertical']>div[class='ght-form-item ght-form-item-vertical']",
+                "dropDownList": "[class^='ght-list ght-list-size-default']>[class='ght-list-items']",
+                "dropDownInput": "input[placeholder='Select Target Days']"
+            },
+            "viewKeywords": {
+                "title": "form[class='ght-form ght-form-vertical']>div[class='ght-form-item ght-form-item-vertical']",
+                "column": "div[class='ght-form-item ght-form-item-vertical']:nth(2)>div[class='ght-form-item-body']",
+                "description": "div[class='description']",
+                "chip": "div[class^='ght-chip ght-chip-hover']",
+                "textArea": "textarea[placeholder='Type here and press Enter-Key']",
+                "uploadInput": "input[class='ght-upload-input']"
+                }
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']",
+        "errorNoti": "div[class$='ght-notification-error']",
+        "warningMsg": "div[type='warning']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    }
+}

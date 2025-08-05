@@ -1,0 +1,206 @@
+{
+    "addBtn": "div[class='ght-table-label'] button[data-variant='contained']",
+    "editHref": "nav[role='group']>a:contains('Edit')",
+    "deleteBtn": "div[class='ght-table-label'] button[title='Delete']",
+    "searchBar": "div[class='ght-table-label'] input[placeholder='Search']",
+    "pageList": {
+        "loading": "div[class$='ght-table-loading']",
+        "table": "div[class='ght-table-body']",
+        "nameColumn": "div[class='ght-table-header'] th[class~='ght-table-fixed']:nth-child(2)",
+        "createByColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(3)",
+        "modificationColumn": "div[class='ght-table-header'] th[class='ght-table-cell']:nth-child(4)",
+        "checkboxTd": "label[class~='ght-checkbox'] input",
+        "nameTd": "td[class~='ght-table-fixed'] div[role='textbox']",
+        "createByTd": "td[class='ght-table-cell']:nth-child(3)",
+        "modificationTd": "td[class='ght-table-cell']:nth-child(4)"
+    },
+    "tarSet": {
+        "drawer": "div[class~='ant-drawer-open']",
+        "drawerTitle": "div[class~='ant-drawer-open'] div[class='ant-drawer-title']",
+        "name": {
+            "title": "b[title='Targeting Name']",
+            "input": "div[class^='ght-form-item-header']:contains('Targeting Name')~div[class='ght-form-item-body'] input",
+            "errorStatus": "div[class$='ght-form-item-error'] b[title='Targeting Name']",
+            "errorMsg": "div[class^='ght-form-item-header']:contains('Targeting Name')~div[class='ght-form-item-explain'] span[class='ght-form-item-message']"
+        },
+        "time": {
+            "title": "b[title='Targeting Time']",
+            "picker": "div[aria-label='time picker']",
+            "info": "div[class^='ght-form-item-header']:contains('Targeting Time')~div[class='ght-form-item-body'] div[class$=description]"
+        },
+        "country": {
+            "title": "b[title='Country']",
+            "selector": "div[class^='ght-form-item-header']:contains('Country')~div[class='ght-form-item-body'] span[class='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']"
+        },
+        "province": {
+            "title": "b[title='Province']",
+            "button": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] button[data-variant='outlined']",
+            "listbox": {
+                "panel": "div[class^='ant-popover css'] div[aria-label='listboxs']",
+                "header": "div[class^='ant-popover css'] div[class*='style_listboxs_header']",
+                "province": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix']",
+                "label": "div[class^='ant-popover css'] label[class='ght-checkbox']",
+                "selected": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2']",
+                "chip": "div[class^='ant-popover css'] div[role='listitem']",
+                "chipClose": "div[class^='ant-popover css'] span[aria-label='close']",
+                "submitBtn": "div[class^='ant-popover css'] div[role='toolbar'] button[title='Submit']"
+            },
+            "preview": {
+                "section": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board']",
+                "title": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] b[role='textbox']",
+                "chip": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='listitem']",
+                "close": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] span[aria-label='close']",
+                "editBtn": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+                "deleteBtn": "div[class^='ght-form-item-header']:contains('Province')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+            }
+        },
+        "carrier": {
+            "title": "b[title='Carrier']",
+            "cludeSelector": "div[class^='ght-form-item-header']:contains('Carrier')~div[class='ght-form-item-body'] div[class~='ant-select-single']",
+            "carSelector": "div[class^='ght-form-item-header']:contains('Carrier')~div[class='ght-form-item-body'] div[class~='ant-select-multiple']",
+            "menu": "div[class*='ant-select-dropdown']",
+            "chip": "div[class^='ght-form-item-header']:contains('Carrier')~div[class='ght-form-item-body'] span[class='ant-select-selection-item-content']",
+            "chipClose": "div[class^='ght-form-item-header']:contains('Carrier')~div[class='ght-form-item-body'] span[aria-label='close']"
+        },
+        "dealID": {
+            "title": "b[title='Deal ID']",
+            "input": "div[class^='ght-form-item-header']:contains('Deal ID')~div[class='ght-form-item-body'] input"
+        },
+        "location": {
+            "title": "b[title='Targeting Location']",
+            "btn": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] button",
+            "map": {
+                "content": "div[class='ant-modal-content']",
+                "searchBar": "div[class='ant-modal-content'] span[aria-label='search']~input",
+                "searchMenu": "div[class='ant-modal-content'] div[role='list']",
+                "lat": "div[class='ant-modal-content'] input[placeholder='Latitude']",
+                "lon": "div[class='ant-modal-content'] input[placeholder='Longitude']",
+                "radius": "div[class='ant-modal-content'] input[placeholder='Radius']",
+                "inBtn": "div[class='ant-modal-content'] button span[aria-label='add']",
+                "outBtn": "div[class='ant-modal-content'] button span[aria-label='less']",
+                "targetBtn": "div[class='ant-modal-content'] button span[aria-label='target']",
+                "pin": "div[class='ant-modal-content'] img[alt='Marker']",
+                "path": "div[class='ant-modal-content'] path[class='leaflet-interactive']",
+                "zoom": "div[class='ant-modal-content'] div[class='leaflet-proxy leaflet-zoom-animated']",
+                "reset": "div[class='ant-modal-content'] button:contains('Reset')",
+                "submit": "div[class='ant-modal-content'] button:contains('OK')"
+            },
+            "preview": {
+                "region": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] div[role='region']",
+                "title": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] div[class='ght-card-header-title']",
+                "content": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] div[class^='ght-card-body']",
+                "editBtn": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] div[class='ght-card-header-extra'] a:contains('Edit')",
+                "deleteBtn": "div[class^='ght-form-item-header']:contains('Targeting Location')~div[class='ght-form-item-body'] div[class='ght-card-header-extra'] a:contains('Delete')"
+            }
+        },
+        "viewability": {
+            "title": "b[title='Minimum Viewability']",
+            "tooltip": "div[class^='ght-form-item-header']:contains('Minimum Viewability') span[aria-label='info-circle']",
+            "selector": "div[class^='ght-form-item-header']:contains('Minimum Viewability')~div[class='ght-form-item-body'] span[class^='ght-input-wrapper w-full']",
+            "menu": "div[class^='ant-popover css']"
+        },
+        "exchange": {
+            "title": "b[title='Block Exchange']",
+            "checkbox": "div[class^='ght-form-item-header']:contains('Block Exchange')~div[class='ght-form-item-body'] div[class$='ght-checkbox-group']"
+        },
+        "handset": {
+            "header": "h3[role='heading']:contains('Handset')",
+            "deviceType": {
+                "title": "b[title='Device Type']",
+                "radio": "div[class^='ght-form-item-header']:contains('Device Type')~div[class='ght-form-item-body'] div[class='ght-radio-group']"
+            },
+            "trafficType": {
+                "title": "b[title='Traffic Type']",
+                "radio": "div[class^='ght-form-item-header']:contains('Traffic Type')~div[class='ght-form-item-body'] div[class='ght-radio-group']"
+            },
+            "osType": {
+                "title": "b[title='Handset OS']",
+                "checkbox": "div[class^='ght-form-item-header']:contains('Handset OS')~div[class='ght-form-item-body'] div[class$='ght-checkbox-group']"
+            },
+            "brand": {
+                "title": "div[class^='ght-form-item-header']:contains('Handset Brand')",
+                "tooltip": "div[class^='ght-form-item-header']:contains('Handset Brand') span[aria-label='info-circle']",
+                "button": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] button[data-variant='outlined']",
+                "listbox": {
+                    "panel": "div[class^='ant-popover css'] div[aria-label='listboxs']",
+                    "header": "div[class^='ant-popover css'] div[class*='style_listboxs_header']",
+                    "brand": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix']",
+                    "label": "div[class^='ant-popover css'] label[class='ght-checkbox']",
+                    "selected": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2']",
+                    "chip": "div[class^='ant-popover css'] div[role='listitem']",
+                    "chipClose": "div[class^='ant-popover css'] span[aria-label='close']",
+                    "submitBtn": "div[class^='ant-popover css'] div[role='toolbar'] button[title='Submit']"
+                },
+                "preview": {
+                    "section": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board']",
+                    "title": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] b[role='textbox']",
+                    "chip": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='listitem']",
+                    "close": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] span[aria-label='close']",
+                    "editBtn": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+                    "deleteBtn": "div[class^='ght-form-item-header']:contains('Handset Brand')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+                }
+            }
+        },
+        "audience": {
+            "header": "h3[role='heading']:contains('Audience')",
+            "title": "b[title='Audience Targeted']",
+            "tooltip": "div[class^='ght-form-item-header']:contains('Audience Targeted') span[aria-label='info-circle']",
+            "button": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] button[data-variant='outlined']",
+            "createBtn": "div[class^='ght-form-item-header']:contains('Audience Targeted') strong",
+            "listbox": {
+                "panel": "div[class^='ant-popover css'] div[aria-label='listboxs']",
+                "header": "div[class^='ant-popover css'] div[class*='style_listboxs_header']",
+                "audience": "div[class^='ant-popover css'] div[role='list']",
+                "item": "div[class^='ant-popover css'] div[class^='style_targeting_audience_item']",
+                "selected": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2']",
+                "chip": "div[class^='ant-popover css'] div[class='style_listboxs_list_container__CK0Ix pr-2'] div[role='listitem']",
+                "chipClose": "div[class^='ant-popover css'] span[aria-label='close']",
+                "submitBtn": "div[class^='ant-popover css'] div[role='toolbar'] button[title='Submit']"
+            },
+            "preview": {
+                "section": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board']",
+                "title": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] b[class^='style_listboxs_board_title']",
+                "chip": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='listitem']",
+                "close": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] span[aria-label='close']",
+                "editBtn": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Edit')",
+                "deleteBtn": "div[class^='ght-form-item-header']:contains('Audience Targeted')~div[class='ght-form-item-body'] div[aria-label='listboxs_board'] div[role='toolbar'] span:contains('Delete')"
+            },
+            "dialog": {
+                "window": "div[class='ant-modal-content']",
+                "header": "div[class='ant-modal-content'] div[class='ant-modal-header']",
+                "content": "div[class='ant-modal-content'] div[class='ant-modal-body']",
+                "submitBtn": "div[class='ant-modal-content'] div[class='ant-modal-footer'] button[class*='primary']",
+                "cancelBtn": "div[class='ant-modal-content'] div[class='ant-modal-footer'] button[class*='default']"
+            }
+        },
+        "publisher": {
+            "header": "h3[role='heading']:contains('Publisher')",
+            "title": "b[title='Publisher Targeting']",
+            "switchBtn": "div[class^='ght-form-item-header']:contains('Publisher Targeting')~div[class='ght-form-item-body'] label[role='switch']",
+            "radio": "div[class^='ght-form-item-header']:contains('Publisher Targeting')~div[class='ght-form-item-body'] div[class$='ght-radio-group']",
+            "specified": {
+                "section": "div[class='ght-form-item ght-form-item-vertical'] b[title='Specified Publisher ']",
+                "title": "b[title^='Specified Publisher ']",
+                "uploadBtn": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] button",
+                "uploadInput": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] input",
+                "info": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] div[class='description']",
+                "downloadBtn": "b[title^='Specified Publisher ']~a",
+                "preview": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] div[aria-label='input_chip']",
+                "inputChip": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] div[aria-label='input_chip'] div[role='listitem']",
+                "textarea": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] div[aria-label='input_chip'] textarea",
+                "chipDelete": "div[class^='ght-form-item-header']:contains('Specified Publisher ')~div[class='ght-form-item-body'] div[aria-label='input_chip'] span[aria-label='close']"
+            }
+        },
+        "submitBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Submit']",
+        "cancelBtn": "div[class~='ant-drawer-open'] div[class*='ght-drawer-footer'] button[title='Cancel']",
+        "successMsg": "div[class*='ght-notification-success']",
+        "errorMsg": "div[class~='ght-message-error']"
+    },
+    "popUpWindow": {
+        "window": "div[class='ant-modal-body']",
+        "message": "div[class^='style_dialog_children_container']",
+        "submitBtn": "div[class='ant-modal-body'] button[title='Submit']",
+        "cancelBtn": "div[class='ant-modal-body'] button[title='Cancel']"
+    }
+}

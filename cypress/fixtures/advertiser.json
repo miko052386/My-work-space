@@ -1,0 +1,10 @@
+{
+    "brand": {
+        "autoTest": "AutoTest",
+        "test_brand": "test_brand"
+    },
+    "advertiser": {
+        "autoTest": "AutoTest",
+        "test_advertiser": "test_advertiser"
+    }
+}
